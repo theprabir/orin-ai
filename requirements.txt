@@ -1,0 +1,36 @@
+# ── Gemini Live API ───────────────────────────────────────
+google-genai
+
+# ── Audio I/O ─────────────────────────────────────────────
+sounddevice
+soundfile
+numpy
+
+# ── Web & Search ──────────────────────────────────────────
+requests
+ddgs
+beautifulsoup4
+
+# ── Browser Control ───────────────────────────────────────
+playwright
+
+# ── System Control ────────────────────────────────────────
+psutil
+pyautogui
+pygetwindow
+pycaw
+comtypes
+screen-brightness-control
+pyperclip
+winapps
+winshell
+
+# ── Camera & Vision ───────────────────────────────────────
+opencv-python
+Pillow
+
+# ── Notifications ─────────────────────────────────────────
+winotify
+
+# ── File Management ───────────────────────────────────────
+pathlib
