@@ -163,7 +163,7 @@ Orin/
 
 ### 2. Clone the repository
 ```bash
-git clone https://github.com/yourusername/orin.git
+git clone https://github.com/theprabir/orin-ai.git
 cd orin
 ```
 
