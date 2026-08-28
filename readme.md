@@ -169,7 +169,7 @@ cd orin
 
 ### 3. Install dependencies
 ```bash
-python install.py
+python installation.py
 ```
 
 ### 4. Get your Gemini API key (free)
